@@ -1,5 +1,4 @@
-# Mirtung Labs — Zenn Technical Articles
+﻿# Mirtung Labs — Zenn Technical Articles
 
-Technical engineering articles for [Zenn.dev](https://zenn.dev), synced automatically via GitHub integration.
+Technical engineering articles synced with https://zenn.dev/mirtung.
 
-- Synced with Zenn.dev (https://zenn.dev/mirtung).
